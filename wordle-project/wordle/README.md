@@ -1,9 +1,8 @@
 # Wordle – CSci 130 Group Project (Fall 2026)
 
 Multi-page Wordle site. Game logic runs in browser JavaScript; PHP + Apache + MySQL/MariaDB provide the word list,
-accounts, game records, statistics and leaderboard. No frameworks.
+accounts, game records, statistics and leaderboard. 
 
-## Prerequisites
 - Apache 2.4 with `mod_rewrite` enabled and `AllowOverride All` for the project folder
 - PHP 8.1+ with `pdo_mysql` (and `curl` for the API test)
 - MySQL 8 / MariaDB 10.4+ (adjust if your class DBMS differs)
@@ -78,4 +77,4 @@ As the specification notes, the target word is chosen client-side, so this is a 
 
 ## Dataset citation
 `data/answers.txt` and `data/allowed.txt` are a small original list of common English five-letter words compiled for
-this project. **Replace them with the instructor-provided lists if available and cite the source here.**
+this project.
