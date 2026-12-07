@@ -6,15 +6,15 @@ Manual: steps below. Add screenshots to a `screenshots/` folder and fill in the 
 
 | Area | Case | How | Expected | Result |
 |---|---|---|---|---|
-| Scoring | Win on trials 1–6 | logic test + play | 1024, 512, 256, 128, 64, 32 | |
+| Scoring | Win on trials 1–6 | logic test + play | 1024, 512, 256, 128, 64, 32 |pass |
 | Scoring | Loss after trial 6 | logic test + play | 0 points | |
 | Scoring | Cumulative total | api test | Sum of all completed games | |
-| Evaluation | All correct / all absent | logic test | All green / all gray | |
+| Evaluation | All correct / all absent | logic test | All green / all gray |pass |
 | Evaluation | Misplaced letters | logic test | Amber ↔ tiles | |
 | Evaluation | Repeated letters in guess / target | logic test | Never more credits than copies in target | |
-| Input | Too short | Press Enter with < 5 letters | "Not enough letters." | |
-| Input | Too long | Type a 6th letter | Ignored | |
-| Input | Non-letters | Type digits/symbols | Ignored | |
+| Input | Too short | Press Enter with < 5 letters | "Not enough letters." |pass |
+| Input | Too long | Type a 6th letter | Ignored |pass |
+| Input | Non-letters | Type digits/symbols | Ignored |pass |
 | Input | Word absent from list | Enter e.g. `zzzzz` | "Not in word list.", row stays, no guess used | |
 | Input | Physical and on-screen keyboard | Play one game with each | Both work; keys colored with symbols | |
 | Authentication | Valid registration and login | login.html | Redirect to game, name in menu | |
